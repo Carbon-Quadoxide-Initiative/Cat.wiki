@@ -21,6 +21,9 @@ For your other agricultural needs,there is **Agricraft**. Based off the **IC2 cr
 Don't forget **Growthcraft**! Growthcraft is a sexy mod aimed at providing tasty alternatives to the usual foods, all while being aesthetically pleasing and a great addition to any base.
 
 
+**Project Red** enables the complex automation of redstone contraptions, while also providing attractive lighting options. Build vast redstone structures just like you did back in the day with Redpower.
+
+
 While technomancy and agrarian fun is time-consuming and fantastic, sometimes one needs to vacation and EXPLORE. For this, we have 3 mods:
 
 -**Twilight Forest** - Explore this alternate dimension and be rewarded with vast amounts of loot- at the price of your own blood and sweat.
