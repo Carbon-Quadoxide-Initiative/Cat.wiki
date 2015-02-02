@@ -15,7 +15,7 @@
 **Railcraft **and **Forestry **are the other two technical mods, included to provide tanks, natural fuels, and more. Railcraft is for your mining and exploration adventures, while Forestry is something you can automate to yeild vast resources with a little- I mean a LOT- of work.
 
 
-For your other agricultural needs,there is **Agricraft**. Based off the **IC2 crops** system (which is of course, also a huge factor in the modpack gameplay), Agricraft is a beautiful way of growing vanilla plants. In fact it's the ONLY way. It integrates with the beautiful** Plant Megapack**, which makes the world both beautiful and provides attractive and tasty food and foliage alternatives.
+For your other agricultural needs,there is **Agricraft**. Based off the **IC2 crops** system (which is of course, also a huge factor in the modpack gameplay), Agricraft is a beautiful way of growing vanilla plants. In fact it's the ONLY way. It integrates with the beautiful** Plant Megapack**, which makes the world both beautiful and provides attractive and tasty food and foliage alternatives. Remember, we also included **AppleCore** to work with **The Spice of life** to encourage "diatary variety through diminishing returns"- so you better *eat* those crops! 
 
 
 Don't forget **Growthcraft**! Growthcraft is a sexy mod aimed at providing tasty alternatives to the usual foods, all while being aesthetically pleasing and a great addition to any base.
@@ -35,3 +35,15 @@ While technomancy and agrarian fun is time-consuming and fantastic, sometimes on
 The rest of the mods are tweaks designed for gameplay and comfort. For one, we have client side tweaks such as **BetterFoliage**, which flavors up the world with extra bits of fluff and eye-candy. We also have mods such as **FogNerf** which removes that nasty void fog. **WAILA** and the various plugins for it show you exactly what you're looking at, while you explore this unknown terrain. **Modpack Tweaks** gives the player an information packet, a mod guide and some tweaks for CQI to provide you a great experience. **ModTweaker** and **Minetwekaer** are also great for us packmakers, and are used to change some recipes. **CustomMainMenu, Resource Loader, BetterTitleScreen** all help make the main menu look nice too.
 
 **Openblocks** has been nerfed to a diminished state, but still provides some really awesome gadgets and tools. **Supercraftingframe** adds a neat little autocrafter to help the player get through Greg's various recipes. **Bibliocraft** adds various aesthetic and functional items, including the Atlas- which we'll get into later. **ThaumicNEI, ThaumcraftNEI**, and **Thaumcraft Mobs** all help with the Thaumcraft experience, as well as piggy-backing on **NEI**, which will help you find recipes (along with **NEIplugins and Integration**).
+
+More tweaks though! **QuickHotbar** is a little known mod, but hold Control+Scrollwheel and watch in amazement as you can access your entire inventory and switch out your hotbars. **Smartmoving** helps you get around the world by enabling Parkour-like jumps, climbs and some pretty Olympic swimming features. **InventoryTweaks** is essentially god, so we of course included it, as well as **NotEnoughKeys** to manage all your various Keybinds.
+
+**Fastcraft** makes your game run like a charm, while **Sampler** let's you track its performance. **FastLeafDecay** works to speed it up too, as well as providing less annoyance through floating leaves.
+
+**Enetbridge** makes the gap between energysystems as slim as possible, so that all your cool machines, from engines to Gregtech machines, to your reactors set up with **Nuclear Control**, work together.
+
+There are three more smaller tech mods at hand too. **IHL** is an IC2 addon with new physics, rubber mechanics, as well as various useful liquids and machines.**Applied Energistics** and **ExtraCells** work in the endgame to make crafting and automation a breeze.
+
+**BetterStorage** provides new storage and asthetic options, while **Chisel** and **Carpenters' blocks** make your base just plain sexy.
+
+Even the world generation is overhauled. This will be detailed in the next page.
