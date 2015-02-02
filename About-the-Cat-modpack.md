@@ -30,4 +30,8 @@ While technomancy and agrarian fun is time-consuming and fantastic, sometimes on
 -**Dark Menagerie** - A little mod that spices up the old vanilla minecraft mobs by adding some rather sexy new ones.
 
 
-The rest of the mods are tweaks designed for gameplay and comfort.
+***
+
+The rest of the mods are tweaks designed for gameplay and comfort. For one, we have client side tweaks such as **BetterFoliage**, which flavors up the world with extra bits of fluff and eye-candy. We also have mods such as **FogNerf** which removes that nasty void fog. **WAILA** and the various plugins for it show you exactly what you're looking at, while you explore this unknown terrain. **Modpack Tweaks** gives the player an information packet, a mod guide and some tweaks for CQI to provide you a great experience. **ModTweaker** and **Minetwekaer** are also great for us packmakers, and are used to change some recipes. **CustomMainMenu, Resource Loader, BetterTitleScreen** all help make the main menu look nice too.
+
+**Openblocks** has been nerfed to a diminished state, but still provides some really awesome gadgets and tools. **Supercraftingframe** adds a neat little autocrafter to help the player get through Greg's various recipes. **Bibliocraft** adds various aesthetic and functional items, including the Atlas- which we'll get into later. **ThaumicNEI, ThaumcraftNEI**, and **Thaumcraft Mobs** all help with the Thaumcraft experience, as well as piggy-backing on **NEI**, which will help you find recipes (along with **NEIplugins and Integration**).
