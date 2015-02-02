@@ -1,0 +1,1 @@
+If you're stupid enough to copy this information and post it elsewhere, be my guest. It isn't very detailed and will make you look like an idiot. Please send us a picture of the comments. We would love to read them.
