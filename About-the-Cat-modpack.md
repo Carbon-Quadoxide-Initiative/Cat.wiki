@@ -15,7 +15,7 @@
 **Railcraft **and **Forestry **are the other two technical mods, included to provide tanks, natural fuels, and more. Railcraft is for your mining and exploration adventures, while Forestry is something you can automate to yeild vast resources with a little- I mean a LOT- of work.
 
 
-For your other agricultural needs,there is **Agricraft**. Based off the **IC2 crops** system (which is of course, also a huge factor in the modpack gameplay), Agricraft is a beautiful way of growing vanilla plants. In fact it's the ONLY way. It integrates with the beautiful** Plant Megapack**, which makes the world both beautiful and provides attractive and tasty food and foliage alternatives. Remember, we also included **AppleCore** to work with **The Spice of life** to encourage "diatary variety through diminishing returns"- so you better *eat* those crops! 
+For your other agricultural needs,there is **Agricraft**. Based off the **IC2 crops** system (which is of course, also a huge factor in the modpack gameplay), Agricraft is a beautiful way of growing vanilla plants. In fact it's the ONLY way. It integrates with the beautiful **Plant Megapack**, which makes the world both beautiful and provides attractive and tasty food and foliage alternatives. Remember, we also included **AppleCore** to work with **The Spice of life** to encourage "diatary variety through diminishing returns"- so you better *eat* those crops! 
 
 
 Don't forget **Growthcraft**! Growthcraft is a sexy mod aimed at providing tasty alternatives to the usual foods, all while being aesthetically pleasing and a great addition to any base.
